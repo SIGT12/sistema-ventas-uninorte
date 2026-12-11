@@ -1,0 +1,5 @@
+composer.phar
+/vendor/
+
+# Credenciales de BD (no subir a repositorios públicos)
+config/config.php

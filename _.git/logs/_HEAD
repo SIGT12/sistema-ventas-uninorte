@@ -1,0 +1,11 @@
+0000000000000000000000000000000000000000 bd6b350e9b695d1f9a0c9f6d7e887c1934404a09 Pablo Britez <pablo@Pablo.(none)> 1787833752 -0300	clone: from https://github.com/pablobritez245-boop/SISTEMA_VENTAS_UNINORTE.git
+bd6b350e9b695d1f9a0c9f6d7e887c1934404a09 e18b07e303f6a9f862bc13b7a7ef3fed4ed64edf Pablo Britez <pablobritez245@gmail.com> 1787838755 -0300	commit: Estructura general del proyecto
+e18b07e303f6a9f862bc13b7a7ef3fed4ed64edf c74c9c357729256c3bb8ea4fe5620589f6c5b555 Pablo Britez <pablobritez245@gmail.com> 1788445509 -0300	commit: implementacion de plantillas
+c74c9c357729256c3bb8ea4fe5620589f6c5b555 d6199a6e3352f36f6fdee6ac8da71b2b773aa73c Pablo Britez <pablobritez245@gmail.com> 1789050116 -0300	commit: Conexion de la base de datos y diseño de la tabla Productos
+d6199a6e3352f36f6fdee6ac8da71b2b773aa73c ad040c316b78634c169590d5860658e3c9eaa4a4 Pablo Britez <pablobritez245@gmail.com> 1789654870 -0300	commit: Creacion de Modelo y controlador
+ad040c316b78634c169590d5860658e3c9eaa4a4 52ab3572df6426b5d1fc8a5c7a8b03e1b58e588f Pablo Britez <pablobritez245@gmail.com> 1790260373 -0300	commit: Cargar datos de la BD al datatable de productos
+52ab3572df6426b5d1fc8a5c7a8b03e1b58e588f 2264b320ffb4db3b418a47eff3b435111d52f61e Pablo Britez <pablobritez245@gmail.com> 1791459024 -0300	commit: agg de template
+2264b320ffb4db3b418a47eff3b435111d52f61e efe82e705bfc1bf111e24c77f43242228a100044 Pablo Britez <pablobritez245@gmail.com> 1791469145 -0300	commit: Agregando Modal y la funcion de eliminar
+efe82e705bfc1bf111e24c77f43242228a100044 7f7aa35e8586167edbc3856f1e369a1b2bb27e2c Pablo Britez <pablobritez245@gmail.com> 1791469587 -0300	commit: Agregando modal y la funcion eliminar
+7f7aa35e8586167edbc3856f1e369a1b2bb27e2c 50959f1aa185010097dd91a87be0c5e064f40fc8 Pablo Britez <pablobritez245@gmail.com> 1791470034 -0300	commit: Agregando modal y funcion eliminar
+50959f1aa185010097dd91a87be0c5e064f40fc8 530581b7cdc9090c5b1c8c800557e55862efa9da Pablo Britez <pablobritez245@gmail.com> 1793888843 -0300	commit: Agregar modulo de usuario
